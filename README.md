@@ -107,6 +107,14 @@ YumeNikki/
 
 ---
 
+## 📄 License
+
+© 2026 Loli Mariscal. All rights reserved.
+
+The code in this repository is shown for portfolio purposes only. It may not be used, copied, modified, distributed or deployed, in whole or in part, without my written permission.
+
+---
+
 <div align="center">
 
 Made by **Loli Mariscal**
