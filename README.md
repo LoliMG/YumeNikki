@@ -1,141 +1,141 @@
-# 🌙 YumeNikki (夢日記) — Diario Onírico, Consciencia y Vigilia
+<div align="center">
 
-**YumeNikki** es una plataforma web diseñada para registrar, explorar y analizar la actividad onírica nocturna, el desarrollo de la lucidez y el diálogo continuo entre el inconsciente y la vida consciente.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b0a1f,50:2a2160,100:8b7cf6&height=220&section=header&text=YumeNikki%20%E5%A4%A2%E6%97%A5%E8%A8%98&fontSize=56&fontColor=f5e9c8&fontAlignY=36&desc=A%20dream%20journal%20for%20dreams%2C%20lucidity%20and%20waking%20life&descAlignY=58&descSize=18&animation=fadeIn" width="100%" alt="YumeNikki" />
 
----
+<img src="https://img.shields.io/badge/React-20232a?style=for-the-badge&logo=react" alt="React" />
+<img src="https://img.shields.io/badge/Vite-20232a?style=for-the-badge&logo=vite" alt="Vite" />
+<img src="https://img.shields.io/badge/Express-20232a?style=for-the-badge&logo=express" alt="Express" />
+<img src="https://img.shields.io/badge/PostgreSQL-20232a?style=for-the-badge&logo=postgresql" alt="PostgreSQL" />
+<img src="https://img.shields.io/badge/Recharts-20232a?style=for-the-badge" alt="Recharts" />
+<img src="https://img.shields.io/badge/Tested_with-Vitest_&_node:test-8b7cf6?style=for-the-badge" alt="Tests" />
 
-## 🔮 ¿De qué va YumeNikki?
+</div>
 
-Llevar un diario de sueños es uno de los ejercicios cognitivos y espirituales más transformadores para conectar con la mente profunda. Al despertar, la memoria onírica se disipa con rapidez; plasmarla por escrito entrena activamente la plasticidad cerebral, aumenta la vividez de las experiencias nocturnas y abre el camino hacia la **lucidez onírica** y el autoconocimiento.
+**YumeNikki** (夢日記, "dream diary") is a web app to record, explore and analyze your dreams, track how your lucid dreaming develops, and connect what happens at night with your waking life.
 
-YumeNikki trasciende el bloc de notas convencional articulando la práctica en torno a pilares fundamentales:
-
-* 📝 **Crónica Onírica Modular**: Registro detallado de la narrativa nocturna, personajes, lugares, simbolismos, notas diurnas y galería de bocetos e ilustraciones.
-* 🔮 **Dimensión Espiritual y Consciencia**: Incubación de sueños (intención o mantra antes de dormir y verificación matutina), niveles de lucidez (1 a 5), vividez perceptual, tipología sagrada (*Sombra, Premonitorio, Visita/Guía, Astral/OBE, etc.*), mensaje del inconsciente y compromiso de acción física en vigilia.
-* ✨ **Sincronías Oníricas**: Registro de eventos, coincidencias y presentimientos cumplidos en la vida real que nacieron de un sueño, calculando automáticamente el tiempo transcurrido hasta su manifestación física.
-* 📖 **Glosario Personal de Símbolos**: Tu propia enciclopedia de arquetipos y significados íntimos, con buscador, filtros y conteo automático de apariciones en tus relatos.
-* 🏷️ **Taxonomía Onírica**: 8 etiquetas semilla por defecto (`SA`, `SL`, `P`, `VA`, etc.) con creación de etiquetas personalizadas y archivado inteligente.
-* 🌌 **Motor Astronómico en Tiempo Real**: Cálculo matemático exacto de las **8 fases lunares** y del **signo del zodíaco tropical** a las 03:00 de la madrugada local (integración con `astronomy-engine` y ajuste automático DST).
-* 🩸 **Correlación del Ciclo Menstrual**: Seguimiento biológico opcional con indicador visual en el calendario (🩸) y estadísticas comparativas entre fases hormonales y tipos de sueños.
-* 📊 **Analítica del Inconsciente**: Cuadros de mando y gráficos interactivos (donuts por tipos de sueño, evolución temporal, radar lunar y distribución horaria).
-* 🛡️ **Intimidad y Blindaje Anti-IA**: Centro legal oficial (`/legal`), soberanía absoluta del usuario sobre sus relatos y compromiso estricto de **cero entrenamiento de Inteligencia Artificial (Anti-AI Training)**.
-
-> 📚 **¿Quieres ver en detalle todo lo que puedes hacer en la aplicación?**  
-> Consulta la guía completa en **[`docs/FUNCIONALITIES.md`](docs/FUNCIONALITIES.md)**.
+When you wake up, dream memories fade fast. Writing them down trains your recall, makes dreams more vivid and is the first step towards **lucid dreaming**. YumeNikki goes beyond a plain notebook and organizes that practice around a few key tools.
 
 ---
 
-## 💻 Stack Tecnológico
+## 🔮 Features
 
-El proyecto está construido bajo una arquitectura desacoplada y orientada a módulos limpios:
+<table>
+<tr>
+<td width="50%" valign="top">
 
-### Frontend (Client)
-* **Framework**: React 18 con Vite (SPA de alto rendimiento).
-* **Enrutamiento**: React Router v6.
-* **Estilos y Diseño**: Bootstrap 5.3 + Sass (`theme.scss`) con tema cósmico oscuro, modo responsivo y fondo espacial interactivo en Canvas (`CosmicBackground`).
-* **Visualización de Datos**: Recharts (gráficos Donut, Área y Radar).
-* **Iconografía**: Lucide React.
-* **Cliente HTTP**: Axios centralizado con interceptores y credenciales seguras.
+### 📝 Dream chronicle
+Log the story of each dream with characters, places, symbols, notes from your day and a gallery for sketches and illustrations.
 
-### Backend (Server)
-* **Entorno**: Node.js con Express (módulos ES).
-* **Base de Datos**: PostgreSQL con cliente `pg` (Pool optimizado y consultas parametrizadas).
-* **Autenticación**: JWT (JSON Web Tokens) transportados en cookies seguras `httpOnly` y cabeceras Bearer.
-* **Criptografía**: `bcrypt` con salting para protección irreversible de contraseñas.
-* **Motor Astronómico**: `astronomy-engine` (algoritmos orbitales y efemérides de alta precisión).
-* **Gestión de Archivos**: Multer con borrado físico automatizado en disco de ilustraciones asociadas a sueños.
-* **Seguridad**: Helmet, CORS restrictivo y Rate Limiting por IP.
+### 🌗 Lucidity & consciousness
+Dream incubation (an intention before sleep, checked in the morning), lucidity level from 1 to 5, vividness, dream type (*shadow, premonitory, guide visit, astral…*), the dream's message and an action to take while awake.
 
----
+### ✨ Synchronicities
+Record real-life events and coincidences that a dream anticipated. The app calculates how long it took for them to happen.
 
-## 📁 Estructura del Proyecto
+### 📖 Personal symbol glossary
+Your own dictionary of symbols and what they mean to you, with search, filters and an automatic count of how often each one appears in your dreams.
 
-```text
-YumeNikki/
-├── Client/                     # Frontend en React + Vite
-│   ├── src/components/         # Componentes transversales (Logo, Navbar, CosmicBackground, UI)
-│   ├── src/data/               # Datos legales y estáticos
-│   ├── src/pages/              # Vistas principales:
-│   │   ├── Home/               # Calendario mensual, tarjeta de hoy y DayPanel
-│   │   ├── Dreams/             # Diario, Sincronías, Glosario, Detalle y Formulario
-│   │   ├── Stats/              # Analítica interactiva y radar lunar
-│   │   ├── Profile/            # Ajustes de perfil, seguridad y ciclo menstrual
-│   │   └── Legal/              # Centro legal oficial con vista de impresión A4
-│   └── src/routes/             # Enrutador protegido y público (AppRoutes)
-├── Server/                     # Backend API en Node.js + Express
-│   ├── config/                 # Conexión a PostgreSQL (db.js)
-│   ├── database/               # Esquema oficial (schema.sql) y scripts de migración
-│   ├── middlewares/            # verifyToken, upload (multer), errorHandler
-│   ├── modules/                # Módulos de dominio:
-│   │   ├── user/               # Registro, autenticación y perfiles
-│   │   ├── dream/              # Crónica onírica e imágenes
-│   │   ├── synchronicity/      # Sincronías y ecos en vigilia
-│   │   ├── glossary/           # Glosario personal de símbolos
-│   │   ├── tag/                # Taxonomía y archivado
-│   │   ├── dayNote/            # Notas de vigilia
-│   │   ├── menstrual/          # Historial y cálculo del ciclo
-│   │   └── stats/              # Métricas y correlaciones
-│   └── utils/                  # Cálculos lunares (astronomy-engine) y JWT
-├── docs/                       # Documentación del proyecto
-│   ├── FUNCIONALITIES.md       # Catálogo exhaustivo de funcionalidades
-│   └── ARQUITECTURA.md         # Decisiones de diseño y arquitectura técnica
-└── docker-compose.yml          # Contenedor local para PostgreSQL (puerto 5434)
-```
+</td>
+<td width="50%" valign="top">
+
+### 🏷️ Tags
+Eight default tags plus your own custom tags, which you can archive.
+
+### 🌌 Real-time astronomy engine
+Calculates the **moon phase** (8 phases) and the **zodiac sign** for each night at 03:00 local time, using `astronomy-engine` and adjusting for daylight saving time.
+
+### 🩸 Cycle tracking (optional)
+Optional menstrual cycle tracking, shown on the calendar and compared with your dream types in the stats.
+
+### 📊 Dream analytics
+Interactive charts: dream types, evolution over time, a lunar radar and time-of-night distribution.
+
+### 🛡️ Privacy first
+Your dreams are yours: a legal and privacy center at `/legal` and a clear commitment that your entries are **never used to train AI**.
+
+</td>
+</tr>
+</table>
+
+> 📚 Full feature guide (in Spanish): [`docs/FUNCIONALITIES.md`](docs/FUNCIONALITIES.md)
 
 ---
 
-## 🚀 Puesta en Marcha Local
+## 🛠️ Tech stack
 
-### 1. Base de Datos (Docker)
+| Area | How it's done |
+|---|---|
+| **Frontend** | React 18 + Vite, React Router v6, Bootstrap 5 + Sass with a dark cosmic theme and an interactive canvas starfield background |
+| **Charts & icons** | Recharts (donut, area and radar charts) and Lucide React |
+| **HTTP client** | A single `fetch` helper that sends credentials with every request |
+| **Backend** | Node.js + Express (ES modules), organized in layers: `route → controller → service → DAL` |
+| **Database** | PostgreSQL (`pg`) with a connection pool and parameterized queries; schema in `Server/database/schema.sql` |
+| **Auth** | JWT in secure `httpOnly` cookies (with a Bearer header fallback), passwords hashed with bcrypt |
+| **Astronomy** | `astronomy-engine` for moon phases and zodiac signs |
+| **Files** | Multer uploads for dream illustrations through a storage adapter that also deletes them when they're no longer needed |
+| **Security** | Helmet, restrictive CORS, rate limiting per IP and validation with Zod |
+| **Tests** | Backend with the Node.js test runner and Supertest; frontend with Vitest + React Testing Library |
+
+---
+
+## 🚀 Run it locally
+
+**1. Database (Docker)**
 ```bash
 docker-compose up -d
 ```
-*(Inicia PostgreSQL en el puerto `5434` según la configuración de entorno).*
+Starts PostgreSQL on port `5434`. Then load the schema from [`Server/database/schema.sql`](Server/database/schema.sql) into the `yume_nikki` database.
 
-### 2. Migraciones de Base de Datos
+**2. Install and start**
 ```bash
-cd Server
-npm run db:migrate
-```
-*(Aplica automáticamente el esquema relacional, extensiones trigrama e índices con control de versiones en `schema_migrations`).*
-
-### 3. Servidor Backend
-```bash
-cd Server
-npm install
-npm run dev
+npm run install-all   # installs Server and Client dependencies
+npm run dev           # starts the API and the React app together
 ```
 
-### 4. Cliente Frontend
+The app runs at `http://localhost:5173`. The server needs a `.env` file with the database connection (`DATABASE_URL` or `DB_HOST`, `DB_PORT`, `DB_USER`, `DB_PASSWORD`, `DB_NAME`), `JWT_SECRET` and `CLIENT_URL`; the client uses `VITE_API_URL`.
+
+**3. Tests**
 ```bash
-cd Client
-npm install
-npm run dev
-```
-
-La aplicación estará accesible en tu navegador en `http://localhost:5173`.
-
----
-
-## 🧪 Pruebas Automatizadas (Testing)
-
-Ambos proyectos cuentan con suites de pruebas unitarias y de integración listas para CI/CD:
-
-```bash
-# Pruebas de Backend (41 tests - Node Test Runner)
-cd Server
-npm test
-
-# Pruebas de Frontend (14 tests - Vitest + React Testing Library)
-cd Client
-npm test
+npm test   # runs the backend and frontend test suites
 ```
 
 ---
 
-## 📚 Documentación Adicional
+## 📁 Project structure
 
-* 📖 **[Guía de Funcionalidades (`docs/FUNCIONALITIES.md`)](docs/FUNCIONALITIES.md)**: Explicación detallada de cada módulo, herramientas de consciencia y atajos.
-* 🏛️ **[Arquitectura y Decisiones Técnicas (`docs/ARQUITECTURA.md`)](docs/ARQUITECTURA.md)**: Flujo en 4 capas (`Route -> Controller -> Service -> DAL`), transacciones ACID, persistencia cloud y seguridad.
-* 📋 **[Plan de Implementación y Modernización (`docs/plan_implementacion.md`)](docs/plan_implementacion.md)**: Registro exhaustivo de auditoría y fases ejecutadas.
-* ⚖️ **Centro Legal y Privacidad**: Consulta directa en la aplicación en `/legal` o a través del botón flotante de ayuda (`?`).
+```text
+YumeNikki/
+├── Client/                     # React + Vite frontend
+│   └── src/
+│       ├── components/         # Logo, Navbar, CosmicBackground, UI components
+│       ├── pages/              # Home (calendar), Dreams, Stats, Profile, Legal
+│       ├── routes/             # Public and protected routes
+│       └── __tests__/          # Frontend tests (Vitest)
+├── Server/                     # Express API
+│   ├── database/               # schema.sql
+│   ├── middlewares/            # verifyToken, uploads, error handler
+│   ├── modules/                # user, dream, synchronicity, glossary, tag, dayNote, menstrual, stats
+│   ├── utils/                  # Moon calculations and JWT
+│   └── tests/                  # Backend tests (node:test)
+├── docs/                       # Feature guide and architecture notes (in Spanish)
+└── docker-compose.yml          # Local PostgreSQL
+```
+
+---
+
+## 📚 More documentation (in Spanish)
+
+- 📖 [Feature guide](docs/FUNCIONALITIES.md): every module and tool in detail.
+- 🏛️ [Architecture](docs/ARQUITECTURA.md): the 4-layer flow, transactions, storage and security decisions.
+
+---
+
+<div align="center">
+
+Made by **Loli Mariscal**
+<br/>
+[Portfolio](https://loli-mariscal.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/loli-mariscal-gonzalez-466416330) · [GitHub](https://github.com/LoliMG)
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8b7cf6,50:2a2160,100:0b0a1f&height=100&section=footer" width="100%" alt="" />
+
+</div>
