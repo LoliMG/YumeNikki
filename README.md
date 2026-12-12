@@ -78,29 +78,6 @@ Your dreams are yours: a legal and privacy center at `/legal` and a clear commit
 
 ---
 
-## 🚀 Run it locally
-
-**1. Database (Docker)**
-```bash
-docker-compose up -d
-```
-Starts PostgreSQL on port `5434`. Then load the schema from [`Server/database/schema.sql`](Server/database/schema.sql) into the `yume_nikki` database.
-
-**2. Install and start**
-```bash
-npm run install-all   # installs Server and Client dependencies
-npm run dev           # starts the API and the React app together
-```
-
-The app runs at `http://localhost:5173`. The server needs a `.env` file with the database connection (`DATABASE_URL` or `DB_HOST`, `DB_PORT`, `DB_USER`, `DB_PASSWORD`, `DB_NAME`), `JWT_SECRET` and `CLIENT_URL`; the client uses `VITE_API_URL`.
-
-**3. Tests**
-```bash
-npm test   # runs the backend and frontend test suites
-```
-
----
-
 ## 📁 Project structure
 
 ```text
