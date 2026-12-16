@@ -119,7 +119,7 @@ The code in this repository is shown for portfolio purposes only. It may not be 
 
 Made by **Loli Mariscal**
 <br/>
-[Portfolio](https://www.loli-mariscal.com/) · [LinkedIn](https://www.linkedin.com/in/loli-mariscal-gonzalez-466416330) · [GitHub](https://github.com/LoliMG)
+[Portfolio](https://www.loli-mariscal.com/) · [LinkedIn](https://www.linkedin.com/in/loli-mariscal-gonzalez/) · [GitHub](https://github.com/LoliMG)
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:8b7cf6,50:2a2160,100:0b0a1f&height=100&section=footer" width="100%" alt="" />
 
